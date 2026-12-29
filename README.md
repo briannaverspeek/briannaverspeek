@@ -17,11 +17,12 @@ The best way to reach me is [LinkedIn](https://www.linkedin.com/in/briannaverspe
 - **Sales Process Intern**, VIDEOS 2B, Nov 2023 – Jan 2024: improved sales workflows and analysed sales data.
 - **Secretary**, Tech Taniwha (a non-profit for Māori in tech), Jul 2024 – present: keeps records, tracks compliance deadlines and runs its Instagram.
 
-### Leadership
+### Leadership and volunteering
 
 - **Co-President**, Auckland University Commerce Students' Association, Nov 2024 – Oct 2025: led a team of 27, representing over 6,000 students.
 - **Founder**, Ignite Mentoring Program, 2025: recruited every mentor and brought together 80 people in its first year.
 - **Vice President of Education**, New Zealand Business Students' Network, 2025: founding member.
+- **Volunteer**, Summer of Tech (connects students with tech internships), 2026: volunteered with Tech Taniwha.
 
 ### Awards
 
