@@ -10,7 +10,7 @@ The best way to reach me is [LinkedIn](https://www.linkedin.com/in/briannaverspe
 
 ### Certificates and training
 
-- **Cloud-based CRM software** (systems for managing customers), Level 4 micro-credential, NZALI, 2025
+- **Cloud-based CRM software, using Salesforce** (systems for managing customers), Level 4 micro-credential, NZALI, 2025
 - **Azure Fundamentals bootcamp**, Microsoft, 2024
 - **Data and AI bootcamp (AI-900)**, Microsoft, 2024
 - **SAP x PwC Hackathon (SAPathon)**, SAP, 2024
