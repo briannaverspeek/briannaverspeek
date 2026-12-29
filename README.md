@@ -7,3 +7,12 @@ I like working where business meets technology.
 - **Looking for:** internships, graduate and junior roles in tech project coordination or business analysis
 
 The best way to reach me is [LinkedIn](https://www.linkedin.com/in/briannaverspeek).
+
+### Certificates and training
+
+- **Cloud-based CRM software** (systems for managing customers), Level 4 micro-credential, NZALI, 2025
+- **Azure Fundamentals bootcamp**, Microsoft, 2024
+- **Data and AI bootcamp (AI-900)**, Microsoft, 2024
+- **SAP x PwC Hackathon (SAPathon)**, SAP, 2024
+- **SQL Fundamentals** (working with databases), DataCamp, 2024
+- **AWS Cloud Practitioner Essentials**, Amazon Web Services, 2024
