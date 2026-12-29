@@ -8,6 +8,27 @@ I like working where business meets technology.
 
 The best way to reach me is [LinkedIn](https://www.linkedin.com/in/briannaverspeek).
 
+### Experience
+
+- **Digital Workplace EUC Intern** (staff computers and devices), Kiwibank, Nov 2025 – Jan 2026: helped lead the pilot stage of a large move from Windows 10 to 11. Coordinated upgrades across teams, flagged risks and gave weekly updates.
+- **AI Consultant Intern**, possibl.ai, Jun – Aug 2025: researched the market and supported early work on an AI chatbot.
+- **Sustainability Consultant Intern**, Universitas 21, Dec 2024 – Feb 2025: designed and pitched strategies to senior stakeholders (decision makers).
+- **Sales Process Intern**, VIDEOS 2B, Nov 2023 – Jan 2024: improved sales workflows and analysed sales data.
+- **Secretary**, Tech Taniwha (a non-profit for Māori in tech), Jul 2024 – present: keeps records, tracks compliance deadlines and runs its Instagram.
+
+### Leadership
+
+- **Co-President**, Auckland University Commerce Students' Association, Nov 2024 – Oct 2025: led a team of 27, representing over 6,000 students.
+- **Founder**, Ignite Mentoring Program, 2025: recruited every mentor and brought together 80 people in its first year.
+- **Vice President of Education**, New Zealand Business Students' Network, 2025: founding member.
+
+### Awards
+
+- **Sullivan/Margaritis Award**, University of Auckland, 2026: up to two recipients a year.
+- **He Raranga Muka Data Analytics Scholarship**, Te Kāhui Raraunga, 2025 and 2026.
+- **Rangatahi Tech Pathways Scholarship**, Te Hapori Matihiko, 2025.
+- **Finalist, Māori and Pacific Business Student of the Year**, EY, 2025.
+
 ### Skills and tools
 
 - **Business:** options analysis, risk registers (lists of risks and who handles them), interviews, report writing
